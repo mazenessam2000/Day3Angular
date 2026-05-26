@@ -1,0 +1,45 @@
+<aside class="sidebar">
+  <!-- Glow -->
+  <div class="sidebar-glow"></div>
+
+  <!-- Header -->
+  <div class="sidebar-header">
+    <h2>ToyVerse</h2>
+    <p>PLAY LIMITLESS</p>
+  </div>
+
+  <!-- Search -->
+  <div class="search-box">
+    <input type="text" placeholder="Search toys..." />
+  </div>
+
+  <!-- Categories -->
+  <div class="sidebar-section">
+    <span class="section-title">
+      Categories
+    </span>
+
+    <ul class="category-list">
+      <li
+        *ngFor="let category of categories"
+        (click)="selectCategory(category.id)"
+        [class.active]="selected === category.id"
+      >
+        {{ category.name }}
+      </li>
+    </ul>
+  </div>
+
+  <!-- Promo Card -->
+  <div class="promo-card">
+    <span>LIMITED OFFER</span>
+
+    <h3>
+      50% OFF
+      <br />
+      Summer Toys ☀️
+    </h3>
+
+    <button>Shop Deals</button>
+  </div>
+</aside>

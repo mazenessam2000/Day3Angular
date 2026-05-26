@@ -1,0 +1,23 @@
+<div class="toy-card" [class.hovered]="isHovered">
+  <div class="card-glow"></div>
+
+  <div class="badge">HOT</div>
+
+  <button class="like-btn">♥</button>
+
+  <div class="image-wrapper">
+    <img [src]="image" [alt]="title" />
+  </div>
+
+  <div class="content">
+    <span class="category">{{ category }}</span>
+
+    <h2>{{ title }}</h2>
+
+    <div class="bottom">
+      <p class="price">{{ price }}</p>
+
+      <button class="buy-btn">Add To Cart</button>
+    </div>
+  </div>
+</div>

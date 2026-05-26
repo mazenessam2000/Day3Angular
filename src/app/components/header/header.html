@@ -1,0 +1,42 @@
+<header class="navbar">
+  <div class="bg-glow glow1"></div>
+  <div class="bg-glow glow2"></div>
+
+  <nav class="nav-container">
+    <!-- Logo -->
+    <div class="logo">
+      <div class="logo-box">🎮</div>
+
+      <div class="logo-text">
+        <h1>ToyVerse</h1>
+        <p>FUN STARTS HERE</p>
+      </div>
+    </div>
+
+    <!-- Desktop Links -->
+    <ul class="nav-links" [class.mobile-active]="menuOpen">
+      <li><a href="#">New Toys</a></li>
+      <li><a href="#">Trending</a></li>
+      <li><a href="#">Educational</a></li>
+      <li><a href="#">Outdoor</a></li>
+      <li><a href="#">Collectibles</a></li>
+    </ul>
+
+    <!-- Actions -->
+    <div class="nav-actions">
+      <button class="icon-btn">🔍</button>
+
+      <button class="cart-btn">
+        🛒
+        <span class="cart-badge">4</span>
+      </button>
+
+      <button class="shop-btn">Shop Now</button>
+    </div>
+
+    <!-- Mobile Button -->
+    <button class="menu-btn" (click)="toggleMenu()">
+      {{ menuOpen ? '✕' : '☰' }}
+    </button>
+  </nav>
+</header>

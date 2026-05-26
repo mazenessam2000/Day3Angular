@@ -1,0 +1,22 @@
+<section class="products-section">
+  <div class="section-header">
+    <span>TOP COLLECTION</span>
+
+    <h1>
+      Toys That Spark
+      <br />
+      Imagination ✨
+    </h1>
+  </div>
+
+  <div class="products-grid">
+    <app-product-card
+      *ngFor="let p of filteredProducts"
+      [title]="p.title"
+      [category]="categories.find(c => c.id === p.categoryId)?.name || 'Unknown'"
+      [price]="p.price"
+      [image]="p.image"
+    >
+    </app-product-card>
+  </div>
+</section>

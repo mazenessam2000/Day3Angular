@@ -1,0 +1,39 @@
+.products-section {
+  min-height: 100vh;
+  padding: 120px 40px;
+  background:
+    radial-gradient(circle at top left,
+      rgba(255, 79, 216, 0.2),
+      transparent 30%),
+    radial-gradient(circle at bottom right,
+      rgba(67, 212, 255, 0.2),
+      transparent 30%),
+    #0f172a;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 80px;
+}
+
+.section-header span {
+  display: inline-block;
+  color: #ffd84d;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 16px;
+}
+
+.section-header h1 {
+  color: white;
+  font-size: clamp(42px, 7vw, 82px);
+  line-height: 0.95;
+  font-weight: 900;
+}
+
+.products-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+}

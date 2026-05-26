@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #0f172a;
+  font-family: 'Poppins', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Layout */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+/* Content */
+.content {
+  flex: 1;
+  width: 100%;
+}
+
+/* Mobile */
+@media (max-width: 992px) {
+  .layout {
+    flex-direction: column;
+  }
+}
